@@ -81,7 +81,7 @@ public class App {
         try {
             System.out.println();
             System.out.println("поиск самого подходящего элемента");
-            checkElements.searchable("kjdhk");
+            checkElements.searchable("календарь");
         } catch (BestResultNotFound e) {
             e.printStackTrace();
         }
