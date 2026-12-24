@@ -110,6 +110,7 @@ public class App {
 
     }
 
+
     private static void eXp() {
         Product productInvalid0 = new SimpleProduct("ручка", 0);
         Product productInvalid1 = new DiscountedProduct("календарь", 0, 20);
